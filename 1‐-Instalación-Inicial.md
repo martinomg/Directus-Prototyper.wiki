@@ -39,3 +39,9 @@ En el terminal usando `docker compose up` la aplicación les dirá que está cor
 ## Acceso
 
 Una vez en Directus, para efectos del ejercicio usen las credenciales por defecto que son `admin@example.com` y contraseña `d1r3ctu5`
+
+## Solicitudes de primera sesión
+Acá les dejo un archivo que pueden importar en postman donde están las solicitudes que hicimos en el taller. Abriendo su espacio de trabajo colocan en el software `file > import`
+[Prototipo.postman_collection.json](https://github.com/user-attachments/files/21690454/Prototipo.postman_collection.json)
+
+
